@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv/
+
+# Streamlit
+.streamlit/
+
+# Data & Models (Optional: sometimes you want to keep data, but pkl files are usually generated)
+# *.pkl
+# data/*.csv
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
