@@ -1,6 +1,6 @@
 pandas
 numpy
 scikit-surprise
-streamlit
 scikit-learn
-
+fastapi
+uvicorn

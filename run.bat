@@ -13,9 +13,9 @@ if exist venv\Scripts\activate (
 :: Check for dependencies (optional but helpful)
 :: pip install -r requirements.txt
 
-:: Run the Streamlit app
-echo Launching Streamlit app...
-streamlit run app.py
+:: Run the FastAPI app
+echo Launching FastAPI app...
+uvicorn app:app --reload
 
 :: Keep window open if it crashes
 pause
